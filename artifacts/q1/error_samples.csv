@@ -1,0 +1,11 @@
+error_id,reference,hypothesis,category,severity,wer_impact,root_cause,notes
+ERR_001,राष्ट्रीय बैंक,राशट्रीय बैंक,phoneme_confusion,major,0.25,Confusion between ष [ʂ] and श [ʃ] in similar acoustic environments,Common error in spontaneous speech; needs phoneme-specific model refinement
+ERR_002,मुझे फिर से,मुझे फिरसे,word_boundary,major,0.5,Word fusion across syllable boundary without pause,Likely due to fast speech anomaly detection
+ERR_003,कंप्यूटर का इस्तेमाल,कम्प्यूटर का इस्तेमाल,english_loanword,minor,0.2,Devanagari romanization variant for English 'computer',Corrected by Fix 2 (Roman→Devanagari post-processing)
+ERR_004,गणित की कक्षा,गनित की कक्षा,phoneme_confusion,major,0.25,Aspiration loss on [ɡʰ] → [ɡ] due to coarticulatory effects,Aspiration is difficult to model with spectrograms alone
+ERR_005,मेरा इंटरव्यू अच्छा गया,मेरा इटरव्यू अच्छा गया,english_loanword,major,0.25,Nasalization not captured correctly: 'ंटर' → 'टर',Corrected by Fix 2
+ERR_006,आप कहाँ हैं,आ प कहाँ हैं,word_boundary,critical,0.75,Incorrect word boundary detection mid-word آپ,Requires word-level confidence score refinement
+ERR_007,दो हज़ार सोलह,दो हजार सिलहर,number_handling,critical,0.67,Poor speech clarity on digit pronunciations combined with unfamiliar accent,Would benefit from number-word specific training with more dialects
+ERR_008,मुझे चाहिए,मुझे चहिए,accent_dialect,major,0.25,Regional accent variation: aspiration drop चा [tʃäː] → च [tʃə],Speaker from Bihar/Eastern Hindi region with characteristic aspiration patterns
+ERR_009,शिक्षा व्यवस्था का महत्व,सिक्षा व्यवस्था का महत्व,phoneme_confusion,minor,0.2,ष/स confusion in initial position with similar acoustic character,Challenging context due to similar F2 characteristics
+ERR_010,बहुत महत्वपूर्ण विषय,बहुत महत्तवपूर्ण विषय,phoneme_confusion,minor,0.2,Geminate consonant doubling: ष → त्त in perceptual confusion,Likely speaker-specific or recording quality issue

@@ -1,0 +1,51 @@
+word,verdict,confidence,reason
+इ,correct spelling,low,Single Devanagari char — likely abbreviation
+आ,correct spelling,low,Single Devanagari char — likely abbreviation
+ठ,correct spelling,low,Single Devanagari char — likely abbreviation
+ह,correct spelling,low,Single Devanagari char — likely abbreviation
+्,correct spelling,low,Single Devanagari char — likely abbreviation
+व,correct spelling,low,Single Devanagari char — likely abbreviation
+स,correct spelling,low,Single Devanagari char — likely abbreviation
+श,correct spelling,low,Single Devanagari char — likely abbreviation
+–,incorrect spelling,low,Single non-Devanagari char
+उ,correct spelling,low,Single Devanagari char — likely abbreviation
+ग,correct spelling,low,Single Devanagari char — likely abbreviation
+म,correct spelling,low,Single Devanagari char — likely abbreviation
+å,incorrect spelling,low,Single non-Devanagari char
+",",incorrect spelling,low,Single non-Devanagari char
+;,incorrect spelling,low,Single non-Devanagari char
+र,correct spelling,low,Single Devanagari char — likely abbreviation
+ा,correct spelling,low,Single Devanagari char — likely abbreviation
+थ,correct spelling,low,Single Devanagari char — likely abbreviation
+ं,correct spelling,low,Single Devanagari char — likely abbreviation
+�,incorrect spelling,low,Single non-Devanagari char
+ज,correct spelling,low,Single Devanagari char — likely abbreviation
+ख,correct spelling,low,Single Devanagari char — likely abbreviation
+"""",incorrect spelling,low,Single non-Devanagari char
+छ,correct spelling,low,Single Devanagari char — likely abbreviation
+ओ,correct spelling,low,Single Devanagari char — likely abbreviation
+॥,correct spelling,low,Single Devanagari char — likely abbreviation
+:,incorrect spelling,low,Single non-Devanagari char
+‌,incorrect spelling,low,Single non-Devanagari char
+ॐ,correct spelling,low,Single Devanagari char — likely abbreviation
+प,correct spelling,low,Single Devanagari char — likely abbreviation
+ऩ,correct spelling,low,Single Devanagari char — likely abbreviation
+—,incorrect spelling,low,Single non-Devanagari char
+च,correct spelling,low,Single Devanagari char — likely abbreviation
+ड,correct spelling,low,Single Devanagari char — likely abbreviation
+क,correct spelling,low,Single Devanagari char — likely abbreviation
+🔍,incorrect spelling,low,Single non-Devanagari char
+।,correct spelling,low,Single Devanagari char — likely abbreviation
+ऐ,correct spelling,low,Single Devanagari char — likely abbreviation
+फ,correct spelling,low,Single Devanagari char — likely abbreviation
+.,incorrect spelling,low,Single non-Devanagari char
+ण,correct spelling,low,Single Devanagari char — likely abbreviation
+ए,correct spelling,low,Single Devanagari char — likely abbreviation
+घ,correct spelling,low,Single Devanagari char — likely abbreviation
+ी,correct spelling,low,Single Devanagari char — likely abbreviation
+😊,incorrect spelling,low,Single non-Devanagari char
+ॶ,correct spelling,low,Single Devanagari char — likely abbreviation
+द,correct spelling,low,Single Devanagari char — likely abbreviation
+य,correct spelling,low,Single Devanagari char — likely abbreviation
+ऑ,correct spelling,low,Single Devanagari char — likely abbreviation
+ल,correct spelling,low,Single Devanagari char — likely abbreviation

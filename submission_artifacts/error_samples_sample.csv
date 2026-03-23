@@ -1,0 +1,3 @@
+idx,reference,predicted,wer,cer,ref_len,severity
+12,मेरा इंटरव्यू कल है,मेरा interview कल है,50.0,21.4,4,Medium
+47,उसने चौदह किताबें खरीदीं,उसने 14 किताबें खरीदी,50.0,18.3,4,High

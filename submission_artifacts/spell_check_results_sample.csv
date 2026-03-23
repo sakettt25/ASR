@@ -1,0 +1,5 @@
+word,verdict,confidence,reason
+है,correct spelling,high,Exact dictionary match
+कंप्यूटर,correct spelling,high,Matches known Devanagari loanword transliteration
+नमसते,incorrect spelling,medium,Negative signals dominate
+computर,incorrect spelling,high,Contains Roman/ASCII letters
